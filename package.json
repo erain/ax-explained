@@ -5,7 +5,7 @@
   "description": "AX Explained — Interactive wire-protocol and 3D isometric architecture tutorial for Google AX (github.com/google/ax) and Agent Substrate.",
   "scripts": {
     "build": "python3 scripts/build.py",
-    "dev": "python3 -m http.server 3000"
+    "dev": "python3 -m http.server 3000 --bind 127.0.0.1"
   },
   "repository": {
     "type": "git",
